@@ -9,6 +9,12 @@
 
 Anouk is a lightweight framework for creating browser extensions with AI capabilities. Plug in any OpenAI-compatible provider (OpenAI, Anthropic, Together.xyz, Ollama, etc.) and start building.
 
+<p align="center">
+  <a href="https://anouk.skelfresearch.com"><b>Website</b></a> •
+  <a href="https://docs.skelfresearch.com/anouk">Documentation</a> •
+  <a href="https://skelfresearch.com">Skelf Research</a>
+</p>
+
 [Documentation](https://docs.skelfresearch.com/anouk) | [GitHub](https://github.com/skelf-research/anouk)
 
 ## Quick Start
@@ -119,3 +125,15 @@ Contributions welcome! Please open an issue or submit a PR.
 ## License
 
 [MIT](LICENSE) - [Skelf Research](https://github.com/skelf-research)
+
+---
+
+## Part of Skelf Research
+
+`anouk` is built by **[Skelf Research](https://skelfresearch.com)** — an independent UK AI research lab publishing production-grade open-source projects.
+
+🌐 [Website](https://anouk.skelfresearch.com) · 📚 [Documentation](https://docs.skelfresearch.com/anouk) · 🔬 [All projects](https://skelfresearch.com/projects) · 🤗 [Hugging Face](https://huggingface.co/skelfresearch)
+
+**Related projects:** [blogus](https://blogus.skelfresearch.com) (package.lock for prompts), [promptel](https://promptel.skelfresearch.com) (declarative prompt DSL), [direktor](https://direktor.skelfresearch.com) (AI text-to-video)
+
+<sub>Released under MIT / Apache-2.0. © Skelf Research Limited.</sub>
