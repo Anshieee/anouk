@@ -122,6 +122,12 @@ npm run dev
 
 Contributions welcome! Please open an issue or submit a PR.
 
+### Releasing
+
+1. Bump `version` in `package.json` and move the `## [Unreleased]` entries in `CHANGELOG.md` into a new `## [X.Y.Z] - YYYY-MM-DD` section.
+2. Tag and push: `git tag vX.Y.Z && git push origin vX.Y.Z`.
+3. The Release workflow creates the GitHub Release with that changelog section as its notes. It fails if the section is missing.
+
 ## License
 
 [MIT](LICENSE) - [Skelf Research](https://github.com/skelf-research)
@@ -136,4 +142,4 @@ Contributions welcome! Please open an issue or submit a PR.
 
 **Related projects:** [blogus](https://blogus.skelfresearch.com) (package.lock for prompts), [promptel](https://promptel.skelfresearch.com) (declarative prompt DSL), [direktor](https://direktor.skelfresearch.com) (AI text-to-video)
 
-<sub>Released under MIT / Apache-2.0. © Skelf Research Limited.</sub>
+<sub>Released under the MIT License. © Skelf Research Limited.</sub>
